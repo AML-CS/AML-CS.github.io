@@ -18,8 +18,10 @@ def bold_lab(a):
 
 # (year, kind, title, authors, venue, url)
 PUBS = [
+ (2027,'journal','Error bounds for the Kalman gain and analysis covariance of a modified-Cholesky ensemble Kalman filter with observation-space updates','Nino-Ruiz, E. D.','Journal of Computational and Applied Mathematics · Elsevier','https://doi.org/10.1016/j.cam.2026.118340'),
+ (2026,'journal','An ensemble Kalman filter implementation based on shrinkage estimators of the precision matrix via modified Cholesky decomposition','Nino-Ruiz, E. D.','Quarterly Journal of the Royal Meteorological Society · RMetS','https://doi.org/10.1002/qj.70335'),
+ (2026,'journal','QG-Python: A reproducible 1.5-layer quasi-geostrophic modelling service with direct sparse solvers, spectral stability diagnostics and filter sensitivity data','Nino-Ruiz, E. D.','Geoscience Data Journal, 13, e70107 · Wiley','https://doi.org/10.1002/gdj3.70107'),
  (2026,'soft','PyTEDA-web: A FastAPI platform for interactive data assimilation benchmarking with real-time streaming and persistent experiment tracking','Nino-Ruiz, E. D.','SoftwareX, 34, 102738 · Elsevier','https://doi.org/10.1016/j.softx.2026.102738'),
- (2026,'journal','Language development and inequality in early childhood: a study in Caribbean Colombian contexts','Nino-Ruiz, E. D. et al.','Vulnerable Children and Youth Studies · Taylor & Francis','https://doi.org/10.1080/17450128.2026.2646858'),
  (2025,'soft','TEDA: A lightweight Python framework for educational data assimilation','Nino-Ruiz, E. D.','SoftwareX, 31, 102297 · Elsevier','https://doi.org/10.1016/j.softx.2025.102297'),
  (2025,'journal','Improved Rosenbrock method with error estimator and Jacobian approximation using complex step','Perez Rivera, J. D., Turizo, D., Nino-Ruiz, E. D., Montoya, O. D.','Results in Applied Mathematics, 27, 100629 · Elsevier','https://doi.org/10.1016/j.rinam.2025.100629'),
  (2025,'soft','Statistical package for computing precision covariance matrices via modified Cholesky decomposition','Nino-Ruiz, E. D., Cabarcas Arrieta, D. S., Fernandez Quiroz, G. R., Quintero, N.','SoftwareX, 30, 102125 · Elsevier','https://doi.org/10.1016/j.softx.2025.102125'),
